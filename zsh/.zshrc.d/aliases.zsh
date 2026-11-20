@@ -91,6 +91,8 @@ alias gwtrm='git worktree remove'                        # Remove a worktree
 
 # Kubernetes
 alias k='kubectl'                                        # Kubectl shorthand
+alias kcuc='kubectl config use-context'                  # Set the current-context in a kubeconfig file
+alias kccc='kubectl config current-context'              # Display the current-context
 alias kcgc='kubectl config get-contexts'                 # List of contexts available
 alias kgp='kubectl get pods'                             # List all pods in ps output format
 alias kgpn='kubectl get pods -n'	                     # Get pods by namespace
