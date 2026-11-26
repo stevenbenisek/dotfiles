@@ -34,6 +34,6 @@ brew "pi-coding-agent"             # AI agent toolkit
 cask "firefox"                     # Popular open-source web browser focused on privacy and customization
 cask "ghostty"                     # Fast, native, feature-rich terminal emulator
 cask "google-chrome"               # Fast, secure, and widely-used web browser
-cask "raycast" if OS.mac?          # Productivity tool for macOS with quick access to apps and workflows
 cask "tailscale"                   # Zero-config VPN for secure remote access to devices
+cask "tinycast" if OS.mac?
 cask "zed"                         # Fast and lightweight code editor with collaborative features
