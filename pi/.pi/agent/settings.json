@@ -1,10 +1,13 @@
 {
-  "lastChangelogVersion": "1.4.0",
-  "defaultProvider": "anthropic",
-  "defaultModel": "claude-sonnet-5-5",
+  "lastChangelogVersion": "1.7.0",
+  "defaultProvider": "openrouter",
+  "defaultModel": "anthropic/claude-opus-5.5",
   "defaultThinkingLevel": "medium",
   "packages": [
     "npm:pi-autoresearch"
   ],
-  "theme": "dark"
+  "theme": "dark",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-autoresearch\",\"scope\":\"user\"}": "1.8.1"
+  }
 }
