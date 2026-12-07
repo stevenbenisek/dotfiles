@@ -33,6 +33,5 @@
     "disableRemoteControl": true,
     "disableWorkflows": true
   },
-  "preferredNotifChannel": "ghostty",
   "tui": "fullscreen"
 }
